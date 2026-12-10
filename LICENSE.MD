@@ -6,18 +6,17 @@ Rippling — Windows setup and configuration · Premium workspace · Zero nag di
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Rippling** for Windows.
+> **This is the download page.** Use the link below to get **Rippling** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[tidurpuepka.moltora.com](https://tidurpuepka.moltora.com/)** |
-| **Full URL** | `https://tidurpuepka.moltora.com/` |
+| **Direct link** | **[Link](https://nznmdunsdcx.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[tidurpuepka.moltora.com](https://tidurpuepka.moltora.com/)** in your browser
+1. Open **[Download](https://nznmdunsdcx.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Rippling — Windows setup and configuration · Premium workspace · Zero nag di
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **tidurpuepka.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
